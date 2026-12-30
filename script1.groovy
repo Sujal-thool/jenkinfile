@@ -9,7 +9,7 @@ pipeline {
         }
          stage("deploy") {
             steps {
-                git branch: 'main', url: 'https://github.com/Sujal-thool/jenkinfile.git'
+                build 'script3'
             }
         }
       
