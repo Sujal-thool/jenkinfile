@@ -4,14 +4,15 @@ pipeline {
     stages {
         stage('Pull') {
             steps {
-                git branch: 'main', url: 'https://github.com/Sujal-thool/jenkinfile.git'
+                git branch: 'main',
+                    url: 'https://github.com/Sujal-thool/jenkinfile.git'
             }
         }
-         stage("deploy") {
+
+        stage('Deploy index.html') {
             steps {
-                build 'script3'
+                sh 'sudo cp index.html /usr/share/nginx/html/'
             }
         }
-      
     }
 }
